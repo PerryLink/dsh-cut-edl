@@ -1,5 +1,9 @@
 # dsh-cut-edl
 
+[![npm version](https://img.shields.io/npm/v/dsh-cut-edl?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-cut-edl)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
+[![dshfind downloads](https://dshfind.com/api/badge/PerryLink/dsh-cut-edl?metric=downloads)](https://dshfind.com/plugins/PerryLink/dsh-cut-edl?ref=badge)
+
 简体中文 | [English](README-en.md)
 
 **面向 DeepSeek Harness 的跨平台口播粗剪时间线与 EDL/FCPXML/SRT 导出插件：零脆弱 Windows 剪映 UIA 自动化，内置自适应底噪静音检测、三档剪辑节奏预设、中英文口癖标删与 24/25/30/60fps 帧精确单调时间线导出。**
@@ -33,6 +37,11 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-cut-edl'
 > 按 `natural` 节奏检测这段口播音量样本里的停顿静音，结合词级时间戳剔除“嗯、那个、就是”等口癖，按 30fps 生成单调连续时间线并同时导出 `.edl`、`.fcpxml` 和同步重排后的 `.srt` 字幕。
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-cut-edl`。
+
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
 
 ## 核心能力
 
@@ -74,7 +83,7 @@ dsh --profile <name> --dump-config | Select-String 'perrylink-cut-edl'
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`
-- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`cordis ^4.0.0`
+- **Peer Dependencies**：`@deepseek-ai/dsh-tools >=0.4.0-rc.1 <0.5.0-0`、`@deepseek-ai/cordis >=4.0.5 <5.0.0`
 
 ## FAQ
 
