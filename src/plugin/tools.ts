@@ -34,6 +34,7 @@ export function createCutEdlTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(detectAdaptiveSilences({ ...args, preset: args.preset ?? 'natural' }))
     },
@@ -62,6 +63,7 @@ export function createCutEdlTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(pruneFillerTokens(args))
     },
@@ -104,6 +106,7 @@ export function createCutEdlTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       return boundedJson(buildMonotonicTimeline({ ...args, fps: args.fps ?? 30 }))
     },
@@ -144,6 +147,7 @@ export function createCutEdlTools() {
       schema: { type: 'string' },
       render: (_args, value) => text(value),
     },
+    isConcurrencySafe: (args) => !args.edlOutputPath && !args.fcpxmlOutputPath && !args.srtOutputPath,
     async execute(args) {
       return boundedJson(exportTimelineEdlXmlSrt({ ...args, fps: args.fps ?? 30 }))
     },
