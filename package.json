@@ -1,6 +1,6 @@
 {
   "name": "dsh-cut-edl",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Cross-platform adaptive silence detector, filler pruner, and FPS-aligned CMX 3600 EDL / FCPXML / SRT exporter for DSH",
   "license": "Apache-2.0",
   "author": "PerryLink",
