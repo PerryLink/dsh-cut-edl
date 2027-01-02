@@ -1,0 +1,8 @@
+{
+  "name": "dsh-cut-edl",
+  "meta": {
+    "title": "Cut EDL Cross-Platform Rough-Cut & EDL/FCPXML/SRT Exporter",
+    "summary": "Cross-platform adaptive silence detector, Chinese/English filler pruner, and FPS-aligned CMX 3600 EDL / FCPXML 1.10 / SRT exporter for DeepSeek Harness.",
+    "detail": "dsh-cut-edl provides 4 local-only tools for DeepSeek Harness (DSH 0.4.x)—cut_detect_silences, cut_prune_fillers, cut_build_timeline, and cut_export_edl_xml—to detect silences with tight/natural/podcast presets, prune fillers, build strictly monotonic 24/25/30/60fps timelines, and export lossless .edl, .fcpxml, and retimed .srt subtitles with zero GUI automation or native dependencies. See docs/MARKET-en.md for full details."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "dsh-cut-edl",
+  "meta": {
+    "title": "Cut EDL 跨平台口播粗剪与 EDL/FCPXML/SRT 导出",
+    "summary": "面向 DeepSeek Harness 的跨平台口播粗剪时间线与工程导出插件：自适应底噪静音检测、中英文口癖标删与 24/25/30/60fps 帧精确 CMX 3600 EDL / FCPXML / SRT 导出。",
+    "detail": "dsh-cut-edl 为 DeepSeek Harness（DSH 0.4.x）提供 4 个纯本地工具（cut_detect_silences、cut_prune_fillers、cut_build_timeline、cut_export_edl_xml），零 GUI 自动化、零原生依赖，按 tight/natural/podcast 三档节奏检测静音与口癖，无损生成单调递增帧精确时间线并导出标准 .edl、.fcpxml 与同步 .srt 字幕。详细市场说明见 docs/MARKET-zh.md。"
+  }
+}
